@@ -1,0 +1,23 @@
+{
+  "id": "25165825",
+  "title": "2022 Weekly Status Meetings",
+  "space_key": "ABA",
+  "body_storage": "<p style=\"text-align: right;\"><ac:structured-macro ac:name=\"create-from-template\" ac:schema-version=\"1\" ac:local-id=\"fe5ed163-180b-4ed9-b939-c5c079f519f1\" ac:macro-id=\"11e466c6-fc37-4231-9cfb-beb9719e2f10\"><ac:parameter ac:name=\"spaceKey\"><ri:space ri:space-key=\"AD\" /></ac:parameter><ac:parameter ac:name=\"blueprintModuleCompleteKey\">com.atlassian.confluence.plugins.confluence-business-blueprints:meeting-notes-blueprint</ac:parameter><ac:parameter ac:name=\"contentBlueprintId\">56a91362-7ca5-41e8-9412-c6189e448ae6</ac:parameter><ac:parameter ac:name=\"templateName\">56a91362-7ca5-41e8-9412-c6189e448ae6</ac:parameter><ac:parameter ac:name=\"title\">@currentDate Meeting Minutes </ac:parameter><ac:parameter ac:name=\"buttonLabel\">Create meeting note</ac:parameter></ac:structured-macro></p><h2>All Meeting Minutes</h2><ac:structured-macro ac:name=\"content-report-table\" ac:schema-version=\"1\" data-layout=\"default\" ac:local-id=\"75aa021d-2fdd-4ac2-9ac2-d9b8050ec1fb\" ac:macro-id=\"5a62801cba760c777ac952ef3ac5ba82\"><ac:parameter ac:name=\"maxResults\">20</ac:parameter><ac:parameter ac:name=\"spaces\" /><ac:parameter ac:name=\"labels\">22-meeting-notes</ac:parameter></ac:structured-macro><p style=\"text-align: right;\" /><h2>Incomplete tasks from meetings</h2><ac:structured-macro ac:name=\"tasks-report-macro\" ac:schema-version=\"1\" data-layout=\"default\" ac:local-id=\"cc2f7509-3360-4544-bb51-44e9b6259539\" ac:macro-id=\"799dff332d8f713ad0838f219cfd28a0\"><ac:parameter ac:name=\"columns\">description,assignee,location</ac:parameter><ac:parameter ac:name=\"spaces\">ABA</ac:parameter><ac:parameter ac:name=\"pageSize\">40</ac:parameter><ac:parameter ac:name=\"isMissingRequiredParameters\">true</ac:parameter><ac:parameter ac:name=\"labels\">22-meeting-notes</ac:parameter></ac:structured-macro><p /><h2>Completed tasks from meetings</h2><ac:structured-macro ac:name=\"tasks-report-macro\" ac:schema-version=\"1\" data-layout=\"default\" ac:local-id=\"af992e18-db85-4d23-86cb-ad92c63b4a1f\" ac:macro-id=\"cbb0912e4b5cacd29078ac1076966bc8\"><ac:parameter ac:name=\"columns\">description,assignee,location</ac:parameter><ac:parameter ac:name=\"spaces\">ABA</ac:parameter><ac:parameter ac:name=\"pageSize\">40</ac:parameter><ac:parameter ac:name=\"isMissingRequiredParameters\">true</ac:parameter><ac:parameter ac:name=\"labels\">22-meeting-notes</ac:parameter><ac:parameter ac:name=\"status\">complete</ac:parameter></ac:structured-macro>",
+  "macros": [
+    "blueprintModuleCompleteKey",
+    "buttonLabel",
+    "columns",
+    "contentBlueprintId",
+    "isMissingRequiredParameters",
+    "labels",
+    "maxResults",
+    "pageSize",
+    "spaceKey",
+    "spaces",
+    "status",
+    "templateName",
+    "title"
+  ],
+  "has_table": false,
+  "has_image": false
+}

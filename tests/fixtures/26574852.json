@@ -1,0 +1,9 @@
+{
+  "id": "26574852",
+  "title": "ABA App Error Log",
+  "space_key": "ABA",
+  "body_storage": "<h2><span style=\"color: rgb(255,86,48);\">Sample Message</span></h2><ac:image ac:align=\"center\" ac:layout=\"center\" ac:original-height=\"262\" ac:original-width=\"701\"><ri:attachment ri:filename=\"image-20220415-152306.png\" ri:version-at-save=\"1\" /></ac:image><table data-layout=\"default\" ac:local-id=\"571273e9-152a-480a-8798-d19b9ad67853\"><colgroup><col style=\"width: 226.67px;\" /><col style=\"width: 226.67px;\" /><col style=\"width: 226.67px;\" /></colgroup><tbody><tr><th><p><strong>Trigger</strong></p></th><th><p><strong>Message</strong></p></th><th><p><strong>Icon</strong></p></th></tr><tr><td><p><span style=\"color: rgb(255,86,48);\">EXAMPLE: </span>Wrong format for a field (email, social security, phone number)</p></td><td><p>English: <br />Invalid ____________. <br />Ex: Invalid Home Phone Number.</p><p>Spanish:<br /><em>Coming </em><ac:link><ri:user ri:userkey=\"6226a09014cd2400690ae38f\" /></ac:link> </p></td><td><ac:image ac:align=\"center\" ac:layout=\"center\" ac:original-height=\"82\" ac:original-width=\"75\"><ri:attachment ri:filename=\"image-20220415-151813.png\" ri:version-at-save=\"1\" /></ac:image><p /></td></tr><tr><td><p /></td><td><p /></td><td><p /></td></tr></tbody></table>",
+  "macros": [],
+  "has_table": true,
+  "has_image": true
+}

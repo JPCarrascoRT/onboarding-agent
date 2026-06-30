@@ -1,0 +1,49 @@
+# --- Secrets / runtime state ----------------------------------------------
+.env
+.env.*
+!.env.example
+
+# --- Project runtime artifacts --------------------------------------------
+chroma_db/
+cache/
+models/
+*.log
+
+# --- Python ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+
+# Build / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+pip-wheel-metadata/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+coverage.xml
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+# --- Editors / OS ---------------------------------------------------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

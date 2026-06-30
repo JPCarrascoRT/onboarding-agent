@@ -1,0 +1,12 @@
+{
+  "id": "22282429",
+  "title": "ABA App Home",
+  "space_key": "ABA",
+  "body_storage": "\n<ac:structured-macro ac:name=\"tip\" ac:schema-version=\"1\" ac:macro-id=\"f12cb885-f6bd-4f23-87bd-b18914372d00\"><ac:rich-text-body>\n    <h3><strong>Welcome to your new space</strong></h3>\n    <p>Use it to create something wonderful.</p>\n    <p><strong>To start, you might want to:</strong></p>\n    <ul>\n      <li>\n        <p><strong>Customise this overview</strong>&nbsp;using the&nbsp;<strong>edit icon</strong>&nbsp;at the top right of this page.</p>\n      </li>\n      <li>\n        <p><strong>Create a new page</strong>&nbsp;by clicking the&nbsp;<strong>+</strong>&nbsp;in the space sidebar, then go ahead and fill it with plans, ideas, or anything else your heart desires.</p>\n      </li>\n    </ul>\n  </ac:rich-text-body></ac:structured-macro>\n<hr />\n<p />\n<p />\n<ac:structured-macro ac:name=\"info\" ac:schema-version=\"1\" ac:macro-id=\"63ccf45c-9ad2-49f9-afa4-9fd0da897cb9\"><ac:rich-text-body>\n    <h6>Need inspiration?</h6>\n    <ul>\n      <li>\n        <p>Get a quick intro into what spaces are, and how to best use them at&nbsp;<a href=\"https://www.atlassian.com/collaboration/confluence-organize-work-in-spaces\">Confluence 101: organize your work in spaces.</a> </p>\n      </li>\n      <li>\n        <p>Check out our guide for ideas on how to&nbsp;<a href=\"https://confluence.atlassian.com/confcloud/set-up-your-space-homepage-827106219.html\">set up your space overview</a>. </p>\n      </li>\n      <li>\n        <p>If starting from a blank space is daunting, try using one of the<a href=\"https://confluence.atlassian.com/display/ConfCloud/Create+a+Space+From+a+Template\">&nbsp;space templates</a>&nbsp;instead.</p>\n      </li>\n    </ul>\n  </ac:rich-text-body></ac:structured-macro>\n<p />",
+  "macros": [
+    "info",
+    "tip"
+  ],
+  "has_table": false,
+  "has_image": false
+}
